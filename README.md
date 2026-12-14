@@ -78,8 +78,9 @@ PC 桌面端 + 手机 App 双端协同，一次导入几十上百条素材，自
 
 ## 获取与联系
 
-- 🌐 **官网 / 落地页**：<https://qcxplus.xscrm.vip/index.html>
-- 📘 **使用教程**：<https://qcxplus.xscrm.vip/jiaocheng.html>
+- 🌐 **产品汇总页**：<https://zy.xscrm.vip/p/quchongxia>
+- 🌐 **官网落地页**：<https://qcxplus.xscrm.vip/index.html>
+- 📘 **使用教程**：<https://zy.xscrm.vip/docs>
 - 💻 **开源仓库**：<https://gitee.com/tiantian81166/lingjian-quchongxia>
 - 💬 **微信**：`tingyuxuanyt`（备注"去重侠"）
 

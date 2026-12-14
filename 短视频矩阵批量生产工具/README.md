@@ -35,4 +35,4 @@
 
 ---
 
-**获取与联系**：[官网](https://qcxplus.xscrm.vip/index.html) ｜ [使用教程](https://qcxplus.xscrm.vip/jiaocheng.html) ｜ 微信 `tingyuxuanyt`（备注"去重侠"）
+**获取与联系**：[产品汇总页](https://zy.xscrm.vip/p/quchongxia) ｜ [官网落地页](https://qcxplus.xscrm.vip/index.html) ｜ [使用教程](https://zy.xscrm.vip/docs) ｜ 微信 `tingyuxuanyt`（备注"去重侠"）
